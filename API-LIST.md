@@ -1,10 +1,10 @@
 # 자산관리
 * 월별 수입
- - GET /api/assets/incomes/{yyyydd}
- ** 예시) 
+  * GET /api/assets/incomes/{yyyydd}
+  * 예시) 
 * 월별 지출금액
-** GET /api/assets/spendings/{yyyydd}
-** 예시)
+  * GET /api/assets/spendings/{yyyydd}
+  * 예시)
 
 # 투자관리
 * 투자 정보 리스트
