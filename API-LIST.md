@@ -8,14 +8,14 @@
 
 # 투자관리
 * 투자 정보 리스트
-** GET /api/investments
-** 예시)
+  * GET /api/investments
+  * 예시)
 * 투자 세부 정보.
-** GET /api/investments/{id}
-** 예시)
+  * GET /api/investments/{id}
+  * 예시)
 * 해당 종목에 투자하기.
-** POST /api/investments/{id}
-** 예시)
+  * POST /api/investments/{id}
+  * 예시)
 * 해당 종목 투자 중지.
 ** POST /api/investments/{id}/pause
 ** 예시)
