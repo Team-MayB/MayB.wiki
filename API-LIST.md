@@ -17,5 +17,5 @@
   * POST /api/investments/{id}
   * 예시)
 * 해당 종목 투자 중지.
-** POST /api/investments/{id}/pause
-** 예시)
+  * POST /api/investments/{id}/pause
+  * 예시)
